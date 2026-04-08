@@ -1,0 +1,24 @@
+{
+    "empleados" : [
+        {
+            "id" : 1,
+            "nombre": "santi",
+            "puesto" : "programador"
+        },
+        {
+            "id" : 2,
+            "nombre": "jugger",
+            "puesto" : "Ux / web"
+        },
+        {
+            "id" : 3,
+            "nombre": "Andrea",
+            "puesto" : "test"
+        },
+        {
+            "id" : 4,
+            "nombre": "Sarah",
+            "puesto" : "servidores"
+        }
+    ]
+}
